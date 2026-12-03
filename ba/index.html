@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baugruben im Bettungsmodulverfahren · Bachelorarbeit Michael Fries</title>
+  <meta name="description" content="Video zur Bachelorarbeit: Programmausgabe einer zweifach verankerten Spundwand über alle zehn Bauphasen, berechnet nach dem Bettungsmodulverfahren.">
+  <meta property="og:title" content="Baugruben im Bettungsmodulverfahren">
+  <meta property="og:description" content="Video zur Bachelorarbeit von Michael Fries, Fachgebiet Geotechnik, Universität Duisburg-Essen.">
+  <meta property="og:image" content="https://michael-fries.de/ba/vorschau.jpg">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <header class="kopf">
+    <a href="../">michael-fries.de</a>
+  </header>
+
+  <main>
+    <div class="inhalt">
+      <p class="dachzeile">Bachelorarbeit · Fachgebiet Geotechnik · Universität Duisburg-Essen</p>
+      <h1>Entwicklung eines Python-Moduls zur Berechnung phasenweise veränderlicher Baugrubensysteme nach dem Bettungsmodulverfahren</h1>
+
+      <p class="kernaussage">Der Bauablauf wirkt sich im Beispiel vor allem auf die Verschiebungen aus. Die Zwischenzustände zeigt nur die phasenweise Berechnung.</p>
+    </div>
+
+    <figure class="video">
+      <p class="quer-tipp">Tipp: Handy quer halten oder Vollbild antippen, dann sind die Beschriftungen lesbar.</p>
+      <video controls autoplay muted loop playsinline preload="metadata"
+             poster="vorschau.jpg" width="2520" height="900">
+        <source src="bauablauf.mp4" type="video/mp4">
+        Dein Browser kann das Video nicht abspielen. <a href="bauablauf.mp4">Video herunterladen</a>
+      </video>
+      <figcaption>Programmausgabe für alle zehn Bauphasen. Links das Baugrubenmodell nach Sulaiman (2026), daneben das statische System der Wand mit Verschiebung w, Moment M und Querkraft Q.</figcaption>
+    </figure>
+
+    <div class="inhalt">
+      <h2>Das Beispiel</h2>
+      <p>Zweifach verankerte Spundwand in Sand, Aushubtiefe 11 m, Einbindetiefe 4 m, zehn Bauphasen vom Einbringen der Wand bis zum Endaushub. Beim letzten Aushub steigt die größte Verschiebung der Wand von 5,7 auf 11,6 mm.</p>
+
+      <h2>Worum es geht</h2>
+      <p>Eine Baugrube entsteht in Schritten: Aushub, Einbau und Vorspannen der Anker wechseln sich ab. Mit jedem Schritt ändern sich Belastung und statisches System der Wand, Verformungen und Vorspannkräfte aus früheren Bauphasen wirken weiter.</p>
+      <p>Am Fachgebiet lagen zwei getrennte Programme vor, das Baugrubenmodell von Sulaiman (2026) und ein Programm für gebettete Balken von Serhan (2026). Eigenständige Python-Module verknüpfen beide über Dateischnittstellen und berechnen die Wand in jeder Bauphase nach dem Bettungsmodulverfahren.</p>
+
+      <p><a class="knopf" href="bauablauf.mp4" download>Video herunterladen (MP4, 1,5 MB)</a></p>
+
+      <h2>Literatur</h2>
+      <div class="literatur">
+        <p>Serhan, M. (2026): Konzeption und KI-gestützte Entwicklung eines Python-Programms zur Berechnung elastisch gebetteter Balken und Pfähle, Bachelor-Thesis Nr. 455, Fachgebiet Geotechnik, Universität Duisburg-Essen (unveröffentlicht)</p>
+        <p>Sulaiman, A. (2026): Entwicklung eines Konzepts und einer Datenbank-Struktur zur Parametrisierung von Baugrubenmodellen mittels Excel und Python, Bachelor-Thesis Nr. 452, Fachgebiet Geotechnik, Universität Duisburg-Essen (unveröffentlicht)</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="fuss">
+    Michael Fries · Betreuung: M.Sc. Khalid Nasr, Prof. Dr.-Ing. E. Perau
+  </footer>
+
+</body>
+</html>
