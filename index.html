@@ -4,24 +4,46 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Michael Fries</title>
-  <meta name="description" content="Persönliche Website von Michael Fries.">
+  <meta name="description" content="Persönliche Website von Michael Fries: Projekte rund um Geotechnik und Python.">
+  <meta name="theme-color" content="#fbf9f4">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <main class="inhalt">
-    <p class="dachzeile">michael-fries.de</p>
-    <h1>Hallo, ich bin Michael.</h1>
-    <p>Hier entsteht gerade meine Website. Bis dahin gibt es schon das hier:</p>
+  <header class="kopf">
+    <a class="marke" href="./"><img src="/favicon.svg" alt="" width="34" height="34">Michael Fries</a>
+    <nav class="nav"><a href="ruhrgeotag/">RuhrGeo-Tag</a></nav>
+  </header>
 
-    <a class="karte" href="ruhrgeotag/">
-      <strong>Bachelorarbeit: Baugruben im Bettungsmodulverfahren</strong>
-      <span>Video zum Poster: eine verankerte Spundwand, Bauphase für Bauphase berechnet.</span>
-    </a>
+  <main>
+    <div class="held">
+      <div>
+        <p class="dachzeile">michael-fries.de</p>
+        <h1>Hallo, ich bin Michael.</h1>
+        <p class="einleitung">Hier sammle ich nach und nach meine Projekte. Den Anfang macht meine Bachelorarbeit aus der Geotechnik: ein Python-Programm, das eine Baugrube Bauphase für Bauphase berechnet.</p>
+      </div>
+      <img src="/favicon.svg" alt="" width="168" height="168">
+    </div>
+
+    <div class="inhalt">
+      <a class="karte" href="ruhrgeotag/">
+        <img src="ruhrgeotag/vorschau.jpg" alt="Programmausgabe im Endaushub: Baugrube, statisches System, Verschiebung, Moment und Querkraft" width="1680" height="600">
+        <div class="text">
+          <span class="schild">RuhrGeo-Tag 2027</span>
+          <strong>Baugruben im Bettungsmodulverfahren</strong>
+          <p>Video zum Poster: eine verankerte Spundwand, Bauphase für Bauphase berechnet.</p>
+          <span class="weiter">Zum Video →</span>
+        </div>
+      </a>
+    </div>
   </main>
 
   <footer class="fuss">
-    Michael Fries
+    <img class="profil" src="/bodenprofil.svg" alt="" width="2400" height="90">
+    <div class="unten"><div>Michael Fries · michael-fries.de</div></div>
   </footer>
 
 </body>

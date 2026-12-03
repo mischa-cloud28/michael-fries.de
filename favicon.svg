@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Kieselstein mit schräg gekippten Gesteinsschichten: Sand, Ocker, Erde, unten Grundwasser-Blau -->
+  <defs>
+    <clipPath id="stein">
+      <path d="M3 37C1 23 13 7 33 6C51 5 63 17 62 33C61 49 49 59 31 59C14 59 5 51 3 37Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#stein)">
+    <rect width="64" height="64" fill="#f0ddb2"/>
+    <g transform="rotate(-20 32 32)">
+      <path d="M-20 24C0 19 18 29 40 22S70 19 84 20V90H-20Z" fill="#df8d3c"/>
+      <path d="M-20 35C2 30 20 40 42 33S70 30 84 31V90H-20Z" fill="#9c6a43"/>
+      <path d="M-20 46C2 41 22 50 44 43S70 41 84 42V90H-20Z" fill="#2f4090"/>
+    </g>
+    <ellipse cx="22" cy="17" rx="10" ry="3.4" fill="#fff" opacity=".5" transform="rotate(-24 22 17)"/>
+  </g>
+  <path d="M3 37C1 23 13 7 33 6C51 5 63 17 62 33C61 49 49 59 31 59C14 59 5 51 3 37Z"
+        fill="none" stroke="#3b2a1d" stroke-width="3"/>
+</svg>

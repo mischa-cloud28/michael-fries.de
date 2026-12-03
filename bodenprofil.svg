@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 90" preserveAspectRatio="xMidYMax slice">
+  <!-- Bodenprofil für die Fußzeile: Sand, Ocker, Erde, darunter die Fußzeile (Erde dunkel).
+       Gestrichelte Linie mit Dreieck: Grundwasserspiegel wie in geotechnischen Zeichnungen. -->
+  <path d="M0 22C200 10 400 30 600 20S1000 8 1200 22S1600 32 1800 18S2200 10 2400 22V90H0Z" fill="#f0ddb2"/>
+  <g fill="#9c6a43" opacity=".28">
+    <ellipse cx="180" cy="34" rx="7" ry="4"/><ellipse cx="520" cy="31" rx="5" ry="3"/>
+    <ellipse cx="860" cy="30" rx="8" ry="4"/><ellipse cx="1010" cy="34" rx="4" ry="2.5"/>
+    <ellipse cx="1290" cy="35" rx="6" ry="3.5"/><ellipse cx="1560" cy="38" rx="5" ry="3"/>
+    <ellipse cx="1930" cy="30" rx="7" ry="4"/><ellipse cx="2250" cy="32" rx="5" ry="3"/>
+  </g>
+  <path d="M0 44C250 36 450 52 700 42S1150 34 1400 46S1850 54 2100 40S2300 38 2400 44V90H0Z" fill="#df8d3c"/>
+  <path d="M0 64C300 58 500 72 800 62S1300 56 1600 66S2100 72 2400 62V90H0Z" fill="#9c6a43"/>
+  <path d="M0 82C400 78 800 86 1200 80S2000 76 2400 82V90H0Z" fill="#6e4a2f"/>
+  <g stroke="#2f4090" stroke-width="2.5" fill="none">
+    <line x1="0" y1="53" x2="2400" y2="53" stroke-dasharray="16 10"/>
+    <line x1="1110" y1="58.5" x2="1130" y2="58.5"/>
+    <line x1="1115" y1="63.5" x2="1125" y2="63.5"/>
+  </g>
+  <polygon points="1107,39 1133,39 1120,52" fill="#2f4090"/>
+</svg>

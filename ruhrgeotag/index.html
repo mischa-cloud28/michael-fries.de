@@ -9,41 +9,75 @@
   <meta property="og:description" content="Video zur Bachelorarbeit von Michael Fries, Fachgebiet Geotechnik, Universität Duisburg-Essen.">
   <meta property="og:image" content="https://michael-fries.de/ruhrgeotag/vorschau.jpg">
   <meta property="og:type" content="website">
+  <meta name="theme-color" content="#fbf9f4">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 
   <header class="kopf">
-    <a href="../">michael-fries.de</a>
+    <a class="marke" href="../"><img src="/favicon.svg" alt="" width="34" height="34">Michael Fries</a>
+    <nav class="nav"><a href="./" aria-current="page">RuhrGeo-Tag</a></nav>
   </header>
 
   <main>
     <div class="inhalt">
-      <p class="dachzeile">Bachelorarbeit · Fachgebiet Geotechnik · Universität Duisburg-Essen</p>
-      <h1>Entwicklung eines Python-Moduls zur Berechnung phasenweise veränderlicher Baugrubensysteme nach dem Bettungsmodulverfahren</h1>
+      <p class="dachzeile">Poster zum 16. RuhrGeo-Tag 2027</p>
+      <h1 class="titel">Entwicklung eines Python-Moduls zur Berechnung phasenweise veränderlicher Baugruben&shy;systeme nach dem Bettungs&shy;modul&shy;verfahren</h1>
+      <ul class="schilder">
+        <li>Bachelorarbeit</li>
+        <li>Fachgebiet Geotechnik</li>
+        <li>Universität Duisburg-Essen</li>
+      </ul>
 
       <p class="kernaussage">Der Bauablauf wirkt sich im Beispiel vor allem auf die Verschiebungen aus. Die Zwischenzustände zeigt nur die phasenweise Berechnung.</p>
     </div>
 
     <figure class="video">
-      <p class="quer-tipp">Tipp: Handy quer halten oder Vollbild antippen, dann sind die Beschriftungen lesbar.</p>
-      <video controls autoplay muted loop playsinline preload="metadata"
-             poster="vorschau.jpg" width="2520" height="900">
-        <source src="bauablauf.mp4" type="video/mp4">
-        Dein Browser kann das Video nicht abspielen. <a href="bauablauf.mp4">Video herunterladen</a>
-      </video>
+      <p class="quer-tipp">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="10" rx="2"/><path d="M18 11v2"/></svg>
+        Handy quer halten oder Vollbild antippen, dann sind die Beschriftungen lesbar.
+      </p>
+      <div class="rahmen">
+        <video controls autoplay muted loop playsinline preload="metadata"
+               poster="vorschau.jpg" width="2520" height="900">
+          <source src="bauablauf.mp4" type="video/mp4">
+          Dein Browser kann das Video nicht abspielen. <a href="bauablauf.mp4">Video herunterladen</a>
+        </video>
+      </div>
       <figcaption>Programmausgabe für alle zehn Bauphasen. Links das Baugrubenmodell nach Sulaiman (2026), daneben das statische System der Wand mit Verschiebung w, Moment M und Querkraft Q.</figcaption>
     </figure>
 
     <div class="inhalt">
-      <h2>Das Beispiel</h2>
-      <p>Zweifach verankerte Spundwand in Sand, Aushubtiefe 11 m, Einbindetiefe 4 m, zehn Bauphasen vom Einbringen der Wand bis zum Endaushub. Beim letzten Aushub steigt die größte Verschiebung der Wand von 5,7 auf 11,6 mm.</p>
+      <ul class="kennzahlen">
+        <li><strong>10</strong><span>Bauphasen bis zum Endaushub</span></li>
+        <li><strong>11<small>m</small></strong><span>Aushubtiefe, Einbindetiefe 4&nbsp;m</span></li>
+        <li><strong>2</strong><span>vorgespannte Anker</span></li>
+        <li><strong>11,6<small>mm</small></strong><span>größte Verschiebung im Endaushub</span></li>
+      </ul>
 
-      <h2>Worum es geht</h2>
-      <p>Eine Baugrube entsteht in Schritten: Aushub, Einbau und Vorspannen der Anker wechseln sich ab. Mit jedem Schritt ändern sich Belastung und statisches System der Wand, Verformungen und Vorspannkräfte aus früheren Bauphasen wirken weiter.</p>
-      <p>Am Fachgebiet lagen zwei getrennte Programme vor, das Baugrubenmodell von Sulaiman (2026) und ein Programm für gebettete Balken von Serhan (2026). Eigenständige Python-Module verknüpfen beide über Dateischnittstellen und berechnen die Wand in jeder Bauphase nach dem Bettungsmodulverfahren.</p>
+      <h2>Der letzte Aushub verdoppelt die Verschiebung</h2>
+      <p>Das Beispiel ist eine zweifach verankerte Spundwand in Sand. Mit dem letzten Aushub steigt die größte Verschiebung der Wand von 5,7 auf 11,6 mm. Wer nur den Endzustand rechnet, sieht diesen Verlauf nicht.</p>
 
-      <p><a class="knopf" href="bauablauf.mp4" download>Video herunterladen (MP4, 1,5 MB)</a></p>
+      <h2>So arbeitet das Programm</h2>
+      <p>Eine Baugrube entsteht in Schritten: Aushub, Einbau und Vorspannen der Anker wechseln sich ab. Mit jedem Schritt ändern sich Belastung und statisches System der Wand, Verformungen und Vorspannkräfte aus früheren Bauphasen wirken weiter. Eigenständige Python-Module verknüpfen zwei vorhandene Programme über Dateischnittstellen und berechnen die Wand in jeder Bauphase.</p>
+
+      <ol class="ablauf">
+        <li class="vorhanden"><strong>Baugruben&shy;modell</strong>Geometrie, Boden und Bauphasen aus Excel (Sulaiman, 2026)</li>
+        <li><strong>Systemmodul</strong>statisches System der Wand je Bauphase</li>
+        <li><strong>Rechenmodul</strong>Bettungs&shy;modul&shy;verfahren mit dem Rechenkern von Serhan (2026)</li>
+        <li><strong>Ausgabe</strong>Bild je Bauphase, Video und Excel-Tabellen</li>
+      </ol>
+      <p class="legende"><span>neu in dieser Arbeit</span><span class="vorhanden">vorhandenes Programm, erweitert</span></p>
+
+      <p>
+        <a class="knopf" href="bauablauf.mp4" download>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+          Video herunterladen <small>MP4, 1,5&nbsp;MB</small>
+        </a>
+      </p>
 
       <h2>Literatur</h2>
       <div class="literatur">
@@ -54,7 +88,8 @@
   </main>
 
   <footer class="fuss">
-    Michael Fries · Betreuung: M.Sc. Khalid Nasr, Prof. Dr.-Ing. E. Perau
+    <img class="profil" src="/bodenprofil.svg" alt="" width="2400" height="90">
+    <div class="unten"><div>Michael Fries · Betreuung: M.Sc. Khalid Nasr, Prof. Dr.-Ing. E. Perau · Fachgebiet Geotechnik, Universität Duisburg-Essen</div></div>
   </footer>
 
 </body>
