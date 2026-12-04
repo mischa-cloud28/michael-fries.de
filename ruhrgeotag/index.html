@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Baugruben im Bettungsmodulverfahren · Bachelorarbeit Michael Fries</title>
-  <meta name="description" content="Video zur Bachelorarbeit: Programmausgabe einer zweifach verankerten Spundwand über alle zehn Bauphasen, berechnet nach dem Bettungsmodulverfahren.">
+  <meta name="description" content="Zwölf Beispielrechnungen zur Bachelorarbeit als Video: eine zweifach verankerte Spundwand in vier Schichtungen, ohne und mit Grundwasser, berechnet nach dem Bettungsmodulverfahren.">
   <meta property="og:title" content="Baugruben im Bettungsmodulverfahren">
-  <meta property="og:description" content="Video zur Bachelorarbeit von Michael Fries, Fachgebiet Geotechnik, Universität Duisburg-Essen.">
+  <meta property="og:description" content="Zwölf Beispielrechnungen zur Bachelorarbeit von Michael Fries, Fachgebiet Geotechnik, Universität Duisburg-Essen.">
   <meta property="og:image" content="https://michael-fries.de/ruhrgeotag/vorschau.jpg">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#fbf9f4">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-  <link rel="stylesheet" href="../style.css?v=2">
+  <link rel="stylesheet" href="../style.css?v=3">
 </head>
 <body>
 
@@ -31,57 +31,85 @@
         <li>Fachgebiet Geotechnik</li>
         <li>Universität Duisburg-Essen</li>
       </ul>
-
-      <p class="kernaussage">Der Bauablauf wirkt sich im Beispiel vor allem auf die Verschiebungen aus. Die Zwischenzustände zeigt nur die phasenweise Berechnung.</p>
+      <p class="einleitung">Auf dem Poster steht ein Beispiel: eine zweifach verankerte Spundwand in Sand. Für die Arbeit habe ich dieselbe Baugrube mit vier Schichtungen gerechnet, ohne und mit Grundwasser. Hier laufen alle zwölf Rechnungen als Video, mit den wichtigsten Ergebnissen dazu.</p>
     </div>
 
-    <figure class="video">
-      <p class="quer-tipp">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="10" rx="2"/><path d="M18 11v2"/></svg>
-        Handy quer halten oder Vollbild antippen, dann sind die Beschriftungen lesbar.
-      </p>
-      <div class="rahmen">
-        <video controls autoplay muted loop playsinline preload="metadata"
-               poster="vorschau.jpg" width="2520" height="900">
-          <source src="bauablauf.mp4" type="video/mp4">
-          Dein Browser kann das Video nicht abspielen. <a href="bauablauf.mp4">Video herunterladen</a>
-        </video>
+    <section class="breit beispiele" aria-labelledby="h-beispiele">
+      <h2 id="h-beispiele">Beispiel wählen</h2>
+      <p class="vorspann">Baugrube, Wand, Anker und Bauablauf sind in allen Rechnungen gleich: 11&nbsp;m tief, zehn Bauphasen. Die Vorspannung der Anker ist je Fall nach EB&nbsp;42 auf 80&nbsp;% der Kraft des nächsten Bauzustands festgelegt (EAB, 2021).</p>
+
+      <form class="auswahl" id="auswahl">
+        <fieldset class="wahl boden">
+          <legend>Boden</legend>
+          <label><input type="radio" name="boden" value="sand" checked><span class="k"><span class="muster" style="--oben: var(--b-sand); --unten: var(--b-sand)"></span>Sand</span></label>
+          <label><input type="radio" name="boden" value="schluff"><span class="k"><span class="muster" style="--oben: var(--b-schluff); --unten: var(--b-schluff)"></span>Schluff</span></label>
+          <label><input type="radio" name="boden" value="sand-schluff"><span class="k"><span class="muster" style="--oben: var(--b-sand); --unten: var(--b-schluff)"></span>Sand über Schluff</span></label>
+          <label><input type="radio" name="boden" value="schluff-sand"><span class="k"><span class="muster" style="--oben: var(--b-schluff); --unten: var(--b-sand)"></span>Schluff über Sand</span></label>
+        </fieldset>
+        <fieldset class="wahl wasser">
+          <legend>Grundwasser und Wand</legend>
+          <label><input type="radio" name="wasser" value="trocken" checked><span class="k"><span><b>ohne Grundwasser</b><small>Wand 15&nbsp;m</small></span></span></label>
+          <label><input type="radio" name="wasser" value="gw"><span class="k"><span><b>Grundwasser 3&nbsp;m unter Gelände</b><small>Wand 15&nbsp;m</small></span></span></label>
+          <label><input type="radio" name="wasser" value="gw-lang"><span class="k"><span><b>Grundwasser 3&nbsp;m unter Gelände</b><small>Wand auf 19&nbsp;m verlängert</small></span></span></label>
+        </fieldset>
+      </form>
+
+      <figure class="video">
+        <p class="quer-tipp">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="10" rx="2"/><path d="M18 11v2"/></svg>
+          Handy quer halten oder Vollbild antippen, dann sind die Beschriftungen lesbar.
+        </p>
+        <div class="rahmen">
+          <video id="video" controls autoplay muted loop playsinline preload="metadata"
+                 poster="videos/sand_trocken.jpg" src="videos/sand_trocken.mp4" width="2520" height="900">
+            Dein Browser kann das Video nicht abspielen.
+          </video>
+        </div>
+        <figcaption>Programmausgabe für jede Bauphase. Links das Baugrubenmodell nach Sulaiman (2026), daneben das statische System der Wand mit Verschiebung w, Moment M und Querkraft Q. Beim Umschalten bleibt das Video in derselben Bauphase.</figcaption>
+      </figure>
+
+      <div class="steckbrief" id="steckbrief" aria-live="polite">
+        <div class="kopfteil">
+          <h3 id="fall-titel">Sand, ohne Grundwasser</h3>
+          <p id="fall-text">Mitteldichter Sand bis 25&nbsp;m Tiefe. Kein Grundwasser, die Wand ist 15&nbsp;m lang und bindet im Endaushub 4&nbsp;m ein.</p>
+          <ul class="hinweise" id="fall-hinweise"></ul>
+        </div>
+        <div class="zahlen">
+          <div>
+            <p class="zwischentitel" id="werte-titel">Endaushub, Phase 10</p>
+            <dl class="werte" id="werte"></dl>
+          </div>
+          <div>
+            <p class="zwischentitel">Größte Verschiebung der Wand je Bauphase in mm, positiv zur Baugrube</p>
+            <div class="diagramm" id="diagramm"></div>
+            <p class="ablesen" id="ablesen">Auf eine Säule zeigen oder tippen, dann steht hier der Wert.</p>
+            <details class="tabelle">
+              <summary>Werte als Tabelle</summary>
+              <table id="tabelle"></table>
+            </details>
+          </div>
+        </div>
       </div>
-      <figcaption>Programmausgabe für alle zehn Bauphasen. Links das Baugrubenmodell nach Sulaiman (2026), daneben das statische System der Wand mit Verschiebung w, Moment M und Querkraft Q.</figcaption>
-    </figure>
+    </section>
 
     <div class="inhalt">
-      <ul class="kennzahlen">
-        <li><strong>10</strong><span>Bauphasen bis zum Endaushub</span></li>
-        <li><strong>11<small>m</small></strong><span>Aushubtiefe, Einbindetiefe 4&nbsp;m</span></li>
-        <li><strong>2</strong><span>vorgespannte Anker</span></li>
-        <li><strong>11,6<small>mm</small></strong><span>größte Verschiebung im Endaushub</span></li>
-      </ul>
+      <h2>Was die zwölf Rechnungen zeigen</h2>
 
-      <h2>Der letzte Aushub verdoppelt die Verschiebung</h2>
-      <p>Das Beispiel ist eine zweifach verankerte Spundwand in Sand. Mit dem letzten Aushub steigt die größte Verschiebung der Wand von 5,7 auf 11,6 mm. Wer nur den Endzustand rechnet, sieht diesen Verlauf nicht.</p>
+      <h3>Ohne Grundwasser</h3>
+      <p>Liegt unter der Sohle Sand, ähneln sich die Ergebnisse: Beim Sand und beim Schluff über Sand beträgt das größte Moment 96 und 90&nbsp;kNm/m, die größte Verschiebung 11,6 und 10,5&nbsp;mm. Beim reinen Schluff ist der Erddruck über der Sohle kleiner und das Moment weniger als halb so groß wie beim Sand. Der Wandkopf bewegt sich dort in allen gestützten Bauphasen zum Erdreich. Beim Sand über Schluff ist der Erddruck im oberen Sand größer als im Schluff darunter. Der obere Anker trägt deshalb fast doppelt so viel wie der untere. In beiden Fällen mit Schluff unter der Sohle liegt B<sub>h</sub>/E<sub>ph</sub> bei 0,76 und damit über dem Hinweiswert von 0,64.</p>
 
-      <h2>So arbeitet das Programm</h2>
-      <p>Eine Baugrube entsteht in Schritten: Aushub, Einbau und Vorspannen der Anker wechseln sich ab. Mit jedem Schritt ändern sich Belastung und statisches System der Wand, Verformungen und Vorspannkräfte aus früheren Bauphasen wirken weiter. Eigenständige Python-Module verknüpfen zwei vorhandene Programme über Dateischnittstellen und berechnen die Wand in jeder Bauphase.</p>
+      <h3>Mit Grundwasser</h3>
+      <p>Steht das Grundwasser außen 3&nbsp;m unter Gelände, wächst der Wasserüberdruck bis zur Sohle auf 80&nbsp;kN/m². Der Erddruck in 8&nbsp;m Tiefe liegt dagegen bei 13 bis 21&nbsp;kN/m². Bei der verlängerten Wand trägt der untere Anker 333 bis 461&nbsp;kN/m, der obere nur 26 bis 36&nbsp;kN/m. Die Momente von 318 bis 506&nbsp;kNm/m liegen über dem plastischen Moment der Spundwand von 300&nbsp;kNm/m, das Programm weist darauf hin. Mit Schluff unter der Sohle fallen Moment und Verschiebung deutlich kleiner aus als mit Sand.</p>
 
-      <ol class="ablauf">
-        <li class="vorhanden"><strong>Baugruben&shy;modell</strong>Geometrie, Boden und Bauphasen aus Excel (Sulaiman, 2026)</li>
-        <li><strong>Systemmodul</strong>statisches System der Wand je Bauphase</li>
-        <li><strong>Rechenmodul</strong>Bettungs&shy;modul&shy;verfahren mit dem Rechenkern von Serhan (2026)</li>
-        <li><strong>Ausgabe</strong>Bild je Bauphase, Video und Excel-Tabellen</li>
-      </ol>
-      <p class="legende"><span>neu in dieser Arbeit</span><span class="vorhanden">vorhandenes Programm, erweitert</span></p>
+      <h3>Wenn die Wand zu kurz ist</h3>
+      <p>Mit der Wand von 15&nbsp;m findet das Programm bei Grundwasser in drei von vier Schichtungen kein Gleichgewicht. Beim Sand, beim Sand über Schluff und beim Schluff über Sand bleibt im Endaushub unter der Sohle kein Bodenauflager, die Rechnung bricht in Phase 10 ab. In der Phase davor hat das Programm jeweils auf B<sub>h</sub>/E<sub>ph</sub> über 0,64 hingewiesen. Nur der reine Schluff rechnet durch, mit B<sub>h</sub>/E<sub>ph</sub> = 0,98. Für den Vergleich ist die Wand deshalb auf 19&nbsp;m verlängert worden.</p>
 
-      <p>
-        <a class="knopf" href="bauablauf.mp4" download>
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
-          Video herunterladen <small>MP4, 1,5&nbsp;MB</small>
-        </a>
-      </p>
+      <h2>Grenzen der Beispiele</h2>
+      <p>Die Beispiele zeigen, wie das Programm rechnet und worauf es hinweist. Sie sind keine Bemessung. Der Wasserüberdruck ist hydrostatisch ohne Umströmung des Wandfußes angesetzt, und der Wasserspiegel in der Baugrube bleibt in allen Bauphasen gleich. Beides wäre für eine Bemessung genauer zu untersuchen.</p>
 
       <h2>Literatur</h2>
       <div class="literatur">
-        <p>Serhan, M. (2026): Konzeption und KI-gestützte Entwicklung eines Python-Programms zur Berechnung elastisch gebetteter Balken und Pfähle, Bachelor-Thesis Nr. 455, Fachgebiet Geotechnik, Universität Duisburg-Essen (unveröffentlicht)</p>
+        <p>Deutsche Gesellschaft für Geotechnik e.V. (Hrsg.) (2021): Empfehlungen des Arbeitskreises „Baugruben“ (EAB), 6. Auflage, Ernst &amp; Sohn, Berlin</p>
         <p>Sulaiman, A. (2026): Entwicklung eines Konzepts und einer Datenbank-Struktur zur Parametrisierung von Baugrubenmodellen mittels Excel und Python, Bachelor-Thesis Nr. 452, Fachgebiet Geotechnik, Universität Duisburg-Essen (unveröffentlicht)</p>
       </div>
     </div>
@@ -92,5 +120,7 @@
     <div class="unten"><div>Michael Fries · Betreuung: M.Sc. Khalid Nasr, Prof. Dr.-Ing. E. Perau · Fachgebiet Geotechnik, Universität Duisburg-Essen</div></div>
   </footer>
 
+  <script src="beispiele.js?v=1"></script>
+  <script src="auswahl.js?v=1"></script>
 </body>
 </html>
