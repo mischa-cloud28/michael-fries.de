@@ -1,4 +1,4 @@
-// Auswahl der zwölf Beispielrechnungen auf michael-fries.de/ruhrgeotag/
+// Auswahl der sechzehn Beispielrechnungen auf michael-fries.de/ruhrgeotag/ (zwölf aus der BA, vier zusätzlich)
 // Die Zahlen stehen in beispiele.js (BEISPIELE), erzeugt von werkzeuge/beispiele_uebernehmen.py.
 // Die Adresse merkt sich die Auswahl, z. B. ruhrgeotag/#schluff_gw-lang.
 
@@ -15,12 +15,15 @@
     "trocken": ["ohne Grundwasser", "Kein Grundwasser, die Wand ist 15 m lang und bindet im Endaushub 4 m ein."],
     "gw": ["Grundwasser, Wand 15 m", "Grundwasser außen 3 m unter Gelände, in der Baugrube auf 11,5 m abgesenkt. Die Wand ist 15 m lang und bindet im Endaushub 4 m ein."],
     "gw-lang": ["Grundwasser, Wand 19 m", "Grundwasser außen 3 m unter Gelände, in der Baugrube auf 11,5 m abgesenkt. Die Wand ist auf 19 m verlängert und bindet im Endaushub 8 m ein."],
+    "gw-tief": ["Grundwasser 7 m, Wand 19 m", "Grundwasser außen 7 m unter Gelände, in der Baugrube auf 11,5 m abgesenkt. Die Wand ist 19 m lang und bindet im Endaushub 8 m ein. Zusätzliche Rechnung, sie steht nicht in der Bachelorarbeit."],
   };
   const BESONDERES = {
     "sand_trocken": "Das ist das Beispiel vom Poster.",
     "schluff_trocken": "Der Wandkopf bewegt sich in allen gestützten Bauphasen zum Erdreich.",
     "sand-schluff_trocken": "Der obere Anker trägt fast doppelt so viel wie der untere.",
     "schluff_gw": "Als einziger Boden rechnet der Schluff mit dieser Wand bis zum Endaushub durch.",
+    "sand_gw-tief": "Gegenüber Grundwasser 3 m unter Gelände sinkt die größte Verschiebung im Endaushub von 83,5 auf 30,8 mm.",
+    "schluff-sand_gw-tief": "Nach dem Vorspannen des oberen Ankers bewegt sich der Wandkopf 22 mm zum Erdreich. Das Programm setzt die Erdseite als Einwirkung ohne Widerstand an, der Wert ist deshalb eher zu groß.",
   };
   const PHASEN = ["Einbringen der Spundwand", "Aushub auf 2 m", "Anker 1 einbauen und vorspannen",
     "Aushub auf 4 m", "Aushub auf 6 m", "Anker 2 einbauen und vorspannen", "Aushub auf 8 m",

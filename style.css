@@ -219,7 +219,7 @@ p { margin: 0 0 1rem; }
   border: 0;
 }
 .wahl.boden { --spalten: 4; }
-.wahl.wasser { --spalten: 3; }
+.wahl.wasser { --spalten: 2; }
 .wahl legend {
   margin-bottom: 0.5rem;
   padding: 0;
@@ -266,7 +266,7 @@ p { margin: 0 0 1rem; }
 }
 @media (max-width: 560px) {
   .wahl.boden { --spalten: 2; }
-  .wahl.wasser { --spalten: 1; }
+  .wahl.wasser { --spalten: 2; }
 }
 
 .steckbrief {

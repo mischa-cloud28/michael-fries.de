@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Baugruben im Bettungsmodulverfahren · Bachelorarbeit Michael Fries</title>
-  <meta name="description" content="Zwölf Beispielrechnungen zur Bachelorarbeit als Video: eine zweifach verankerte Spundwand in vier Schichtungen, ohne und mit Grundwasser, berechnet nach dem Bettungsmodulverfahren.">
+  <meta name="description" content="Sechzehn Beispielrechnungen zur Bachelorarbeit als Video: eine zweifach verankerte Spundwand in vier Schichtungen, ohne und mit Grundwasser, berechnet nach dem Bettungsmodulverfahren.">
   <meta property="og:title" content="Baugruben im Bettungsmodulverfahren">
-  <meta property="og:description" content="Zwölf Beispielrechnungen zur Bachelorarbeit von Michael Fries, Fachgebiet Geotechnik, Universität Duisburg-Essen.">
+  <meta property="og:description" content="Sechzehn Beispielrechnungen zur Bachelorarbeit von Michael Fries, Fachgebiet Geotechnik, Universität Duisburg-Essen.">
   <meta property="og:image" content="https://michael-fries.de/ruhrgeotag/vorschau.jpg">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#fbf9f4">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-  <link rel="stylesheet" href="../style.css?v=3">
+  <link rel="stylesheet" href="../style.css?v=4">
 </head>
 <body>
 
@@ -31,7 +31,7 @@
         <li>Fachgebiet Geotechnik</li>
         <li>Universität Duisburg-Essen</li>
       </ul>
-      <p class="einleitung">Auf dem Poster steht ein Beispiel: eine zweifach verankerte Spundwand in Sand. Für die Arbeit habe ich dieselbe Baugrube mit vier Schichtungen gerechnet, ohne und mit Grundwasser. Hier laufen alle zwölf Rechnungen als Video, mit den wichtigsten Ergebnissen dazu.</p>
+      <p class="einleitung">Auf dem Poster steht ein Beispiel: eine zweifach verankerte Spundwand in Sand. Für die Arbeit habe ich dieselbe Baugrube mit vier Schichtungen gerechnet, ohne und mit Grundwasser. Hier laufen alle zwölf Rechnungen als Video, mit den wichtigsten Ergebnissen dazu. Dazu kommen vier zusätzliche Rechnungen mit tieferem Grundwasser, die nicht in der Arbeit stehen. In ihnen rechnet das Programm bis zum Endaushub durch, und B<sub>h</sub>/E<sub>ph</sub> bleibt unter dem Hinweiswert.</p>
     </div>
 
     <section class="breit beispiele" aria-labelledby="h-beispiele">
@@ -51,6 +51,7 @@
           <label><input type="radio" name="wasser" value="trocken" checked><span class="k"><span><b>ohne Grundwasser</b><small>Wand 15&nbsp;m</small></span></span></label>
           <label><input type="radio" name="wasser" value="gw"><span class="k"><span><b>Grundwasser 3&nbsp;m unter Gelände</b><small>Wand 15&nbsp;m</small></span></span></label>
           <label><input type="radio" name="wasser" value="gw-lang"><span class="k"><span><b>Grundwasser 3&nbsp;m unter Gelände</b><small>Wand auf 19&nbsp;m verlängert</small></span></span></label>
+          <label><input type="radio" name="wasser" value="gw-tief"><span class="k"><span><b>Grundwasser 7&nbsp;m unter Gelände</b><small>Wand 19&nbsp;m, zusätzlich</small></span></span></label>
         </fieldset>
       </form>
 
@@ -93,7 +94,7 @@
     </section>
 
     <div class="inhalt">
-      <h2>Was die zwölf Rechnungen zeigen</h2>
+      <h2>Was die Rechnungen zeigen</h2>
 
       <h3>Ohne Grundwasser</h3>
       <p>Liegt unter der Sohle Sand, ähneln sich die Ergebnisse: Beim Sand und beim Schluff über Sand beträgt das größte Moment 96 und 90&nbsp;kNm/m, die größte Verschiebung 11,6 und 10,5&nbsp;mm. Beim reinen Schluff ist der Erddruck über der Sohle kleiner und das Moment weniger als halb so groß wie beim Sand. Der Wandkopf bewegt sich dort in allen gestützten Bauphasen zum Erdreich. Beim Sand über Schluff ist der Erddruck im oberen Sand größer als im Schluff darunter. Der obere Anker trägt deshalb fast doppelt so viel wie der untere. In beiden Fällen mit Schluff unter der Sohle liegt B<sub>h</sub>/E<sub>ph</sub> bei 0,76 und damit über dem Hinweiswert von 0,64.</p>
@@ -103,6 +104,10 @@
 
       <h3>Wenn die Wand zu kurz ist</h3>
       <p>Mit der Wand von 15&nbsp;m findet das Programm bei Grundwasser in drei von vier Schichtungen kein Gleichgewicht. Beim Sand, beim Sand über Schluff und beim Schluff über Sand bleibt im Endaushub unter der Sohle kein Bodenauflager, die Rechnung bricht in Phase 10 ab. In der Phase davor hat das Programm jeweils auf B<sub>h</sub>/E<sub>ph</sub> über 0,64 hingewiesen. Nur der reine Schluff rechnet durch, mit B<sub>h</sub>/E<sub>ph</sub> = 0,98. Für den Vergleich ist die Wand deshalb auf 19&nbsp;m verlängert worden.</p>
+
+      <h3>Zusätzlich: Grundwasser 7&nbsp;m unter Gelände</h3>
+      <p>Diese vier Rechnungen stehen nicht in der Arbeit. Wand, Anker und Bauablauf sind wie bei der verlängerten Wand, nur das Grundwasser steht außen 7 statt 3&nbsp;m unter Gelände. Der Wasserüberdruck erreicht an der Sohle dann 40 statt 80&nbsp;kN/m². In allen vier Schichtungen rechnet das Programm bis zum Endaushub durch. B<sub>h</sub>/E<sub>ph</sub> liegt bei 0,60 bis 0,61 und damit unter dem Hinweiswert von 0,64. Die Momente von 155 bis 254&nbsp;kNm/m bleiben unter dem plastischen Moment von 300&nbsp;kNm/m. Beim Sand sinkt die größte Verschiebung im Endaushub von 83,5 auf 30,8&nbsp;mm und die Kraft im unteren Anker von 461 auf 221&nbsp;kN/m.</p>
+      <p>Mit der Wand von 15&nbsp;m läuft bei keinem der gerechneten Grundwasserstände von 3 bis 11&nbsp;m unter Gelände eine Rechnung so durch. Selbst bei 11&nbsp;m bricht sie in drei von vier Schichtungen im Endaushub ab. Unter der Sohle trägt der Boden dann nur mit seiner Wichte unter Auftrieb, und der Erdwiderstand ist entsprechend kleiner.</p>
 
       <h2>Grenzen der Beispiele</h2>
       <p>Die Beispiele zeigen, wie das Programm rechnet und worauf es hinweist. Sie sind keine Bemessung. Der Wasserüberdruck ist hydrostatisch ohne Umströmung des Wandfußes angesetzt, und der Wasserspiegel in der Baugrube bleibt in allen Bauphasen gleich. Beides wäre für eine Bemessung genauer zu untersuchen.</p>
@@ -120,7 +125,7 @@
     <div class="unten"><div>Michael Fries · Betreuung: M.Sc. Khalid Nasr, Prof. Dr.-Ing. E. Perau · Fachgebiet Geotechnik, Universität Duisburg-Essen</div></div>
   </footer>
 
-  <script src="beispiele.js?v=1"></script>
-  <script src="auswahl.js?v=1"></script>
+  <script src="beispiele.js?v=2"></script>
+  <script src="auswahl.js?v=2"></script>
 </body>
 </html>
