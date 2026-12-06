@@ -1,9 +1,10 @@
 # michael-fries.de soll nicht in Suchmaschinen erscheinen.
 # Jede Seite trägt dafür <meta name="robots" content="noindex">. Damit Suchmaschinen das lesen
 # können, dürfen sie die Seiten selbst abrufen. Videos und Bilder rufen sie gar nicht ab.
+# Ordnernamen stehen hier bewusst nicht, damit die Datei nicht verrät, wo die Videos liegen.
 User-agent: *
-Disallow: /ruhrgeotag/videos/
-Disallow: /ruhrgeotag/vorschau.jpg
+Disallow: /*.mp4$
+Disallow: /*.jpg$
 
 # Crawler für KI-Training sperren
 User-agent: GPTBot
